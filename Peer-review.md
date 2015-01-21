@@ -11,7 +11,7 @@ Thomas Stephens
 * Decomposition 3
 * Modularization 3
 
-*# Comments:
+# Comments:
 Code zag er goed uit. Code was goed te bgrijpen.
 
 
