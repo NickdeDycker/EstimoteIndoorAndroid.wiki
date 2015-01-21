@@ -12,6 +12,6 @@ Thomas Stephens
 * Modularization 3
 
 # Comments:
-Code zag er goed uit. Code was goed te bgrijpen.
+Code zag er goed uit. Code was goed te begrijpen.
 
 
