@@ -20,4 +20,12 @@
 - Read up on how to define the distance myself, rather than using the SDK.
 
 18/1/2015:
-- Ability to change beacon power in app.
+- Tried to view/change beacon power in app.
+
+19-23/1/2015:
+- Added z-axis (hard-coded still because eclipse crashes)
+- The beacons are now sorted on their minor
+- Added two different ways of measuring distance
+- Rewrote some code
+- Added a reset button to start fresh
+- Changed the way the user and beacons show up on the map
