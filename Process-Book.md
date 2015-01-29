@@ -29,3 +29,12 @@
 - Rewrote some code
 - Added a reset button to start fresh
 - Changed the way the user and beacons show up on the map
+
+24-28/1/2015:
+- Added activity to change x, y, z and the minor, power and interval settings.
+- Added a small info button to see what every aspect of a beacon means.
+- Refactored the code
+- Names/comments/headers/indentation fixed etc.
+- Changed to single measurement to a tablelayout.
+- Changed the algorithm a small bit in case of special cases.
+- Added a timer before a user position shows.
