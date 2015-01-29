@@ -1,10 +1,9 @@
-Welcome to the EstimoteIndoorAndroid wiki!
 # EstimoteIndoorAndroid
 Estimote Indoor Location finder
 =======================
 This app is supposed is to find Estimote Beacons and return a somewhat reliable measurement for the distance.
 Using multiple beacons, the app can also provide a location of the user if he/she is in range of at least 3 known beacons.
-The app will first be developed to become aware of the possibilities of the beacon and its accuracy.
+The app will first be developed to become aware of the possibilities of the beacon and its accuracy and might be therefore not very user-friendly.
 
 ![App Layout](https://github.com/NickdeDycker/EstimoteIndoorAndroid/blob/master/App%20layout.png)
 
@@ -13,15 +12,16 @@ HomeActivity
 -	Connect to the estimote beacons.
 -	Show the number of found beacons in the first button, this button redirects to BeaconListActivity.
 -	The second button goes to LocationActivity.
--	The third button shows the distances (and maybe some general info) of all the nearby beacons beneath it in a text box at the time of clicking. 
+-	The fourth button shows the distances (and maybe some general info) of all the nearby beacons beneath it in a tablelayout at the time of clicking. 
+-	The third button is to show some general information about the beacon properties.
 
 BeaconListActivity
 =======================
 -	Connect to the estimote beacons.
 -	Show all the beacons in a list, using a ListAdapter. This will be similar as to how the picture will do it, but maybe in a different order (some of the data are really long strings).
--	Clicking on a list item (a beacon) allows the user to change certain settings (it sends the user to the BeaconPropertiesActivity) like the position it’s in or its major/minor. I’m not sure on how I am gonna implement this in the design. 
+-	Clicking on a list item (a beacon) allows the user to change certain settings (it sends the user to the BeaconPropertiesActivity) like the position it’s in or its major/minor.
 
-MapActivity
+MapPosActivity
 =======================
 -	Connect to the estimote beacons.
 -	Show a picture and specify its width and height in meters (as how big it would be in reality). Not sure if this will be hardcoded or not. If there’s time left a button will be implemented that can change the settings on this picture.
